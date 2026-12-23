@@ -41,3 +41,7 @@ docs/
 4. Pyydä Claudea: *"Tee tästä videosta linkkarivideo"* ja liitä mukaan käsikirjoitus.
 
 Skill tarvitsee ffmpegin, Pythonin (numpy ja Pillow) ja Inter-fontin. Clauden pilvityötilassa ne ovat valmiina. Tekstityksen tavulaskenta on tehty suomelle.
+
+## Lisenssi
+
+MIT. Saat käyttää, muokata ja jakaa skilliä vapaasti, kunhan lisenssiteksti säilyy mukana. Katso [LICENSE](LICENSE).
